@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "John@doe.com",
+    "address": "123 Main St, Anytown, USA",
+    "phone": "+1-555-1234"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "Jane@doe.com",
+    "address": "456 Oak St, Sometown, USA",
+    "phone": "+1-555-5678"
+  },
+  {
+    "id": 3,
+    "name": "Alice Johnson",
+    "email": "alice@test.com",
+    "address": "789 Pine St, Othertown, USA",
+    "phone": "+1-555-8765"
+  },
+  {
+    "id": 4,
+    "name": "kyle",
+    "email": "test@test.com",
+    "address": "akdhheh atheheh",
+    "phone": "8488847474"
+  },
+  {
+    "id": 5,
+    "name": "dd",
+    "email": "ddd",
+    "address": "ddd",
+    "phone": "ddd"
+  },
+  {
+    "id": 6,
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "address": "789 Sample Blvd, Example City, EX 24680",
+    "phone": "+1-555-5671"
+  },
+  {
+    "id": 7,
+    "name": "Jessica M. Turner",
+    "email": "jessica.turner82@examplemail.com",
+    "address": "4821 Willowbrook Ave, Apt 9B, Columbus, OH 43215",
+    "phone": "+1-614-555-2378"
+  }
+]
